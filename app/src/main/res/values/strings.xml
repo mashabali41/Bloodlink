@@ -1,3 +1,182 @@
 <resources>
-    <string name="app_name">Bloodlink</string>
+    <string name="app_name">BloodLink</string>
+    <string name="app_tagline">Connecting donors, saving lives</string>
+
+    <!-- Navigation & Tabs -->
+    <string name="nav_home">Home</string>
+    <string name="nav_donors">Donors</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_banks">Banks</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Splash & Config -->
+    <string name="firebase_not_configured">Firebase is not configured yet. Add google-services.json to app/ and rebuild.</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to find donors or respond to urgent requests</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join the BloodLink donor community</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_city">City</string>
+    <string name="label_blood_group">Blood Group</string>
+    <string name="checkbox_register_as_donor">Register me as a blood donor</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="btn_forgot_password">Forgot password?</string>
+    <string name="switch_to_register">Don\'t have an account? Sign Up</string>
+    <string name="switch_to_login">Already have an account? Sign In</string>
+    <string name="dialog_reset_password_title">Reset Password</string>
+    <string name="dialog_reset_password_msg">Enter your registered email to receive a password reset link.</string>
+    <string name="btn_send_reset">Send Reset Link</string>
+    <string name="msg_reset_email_sent">Password reset email sent. Check your inbox.</string>
+
+    <!-- Validation Errors -->
+    <string name="err_name_required">Please enter your full name</string>
+    <string name="err_invalid_email">Please enter a valid email address</string>
+    <string name="err_invalid_password">Password must be at least 6 characters</string>
+    <string name="err_invalid_phone">Please enter a valid phone number (at least 7 digits)</string>
+    <string name="err_city_required">Please enter a city</string>
+    <string name="err_patient_required">Please enter the patient\'s name</string>
+    <string name="err_hospital_required">Please enter the hospital name</string>
+    <string name="err_units_invalid">Enter units needed between 1 and 20</string>
+    <string name="err_date_required">Please select a required-by date</string>
+    <string name="err_generic">Something went wrong. Please try again.</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_greeting_default">Hello, Hero</string>
+    <string name="home_greeting_format">Hello, %1$s</string>
+    <string name="home_subtitle">Every drop counts today</string>
+    <string name="home_quick_actions">Quick Actions</string>
+    <string name="action_find_donor">Find Donor</string>
+    <string name="action_request_blood">Request Blood</string>
+    <string name="action_blood_banks">Blood Banks</string>
+    <string name="action_my_requests">My Requests</string>
+    <string name="stat_total_donors">Donors</string>
+    <string name="stat_open_requests">Open Requests</string>
+    <string name="stat_my_donations">My Donations</string>
+    <string name="section_urgent_requests">Urgent Requests</string>
+    <string name="btn_see_all">See All</string>
+    <string name="empty_urgent_requests">No urgent blood requests right now.</string>
+    <string name="btn_open_admin">Open Admin Panel</string>
+    <string name="admin_badge_label">Admin Access</string>
+
+    <!-- Find Donors -->
+    <string name="donors_title">Find Blood Donors</string>
+    <string name="hint_search_city">Search by city…</string>
+    <string name="chip_all">All</string>
+    <string name="btn_call">Call</string>
+    <string name="btn_whatsapp">WhatsApp</string>
+    <string name="donor_distance_km">%.1f km away</string>
+    <string name="donor_location_unknown">Distance unavailable</string>
+    <string name="donor_verified">Verified</string>
+    <string name="empty_donors_title">No matching donors found</string>
+    <string name="empty_donors_subtitle">Try clearing the city filter or selecting a different blood group.</string>
+    <string name="err_no_dialer">No phone app found to place a call</string>
+    <string name="err_no_whatsapp">WhatsApp or a browser is not available</string>
+    <string name="location_permission_rationale">Location access helps sort nearby donors by distance.</string>
+
+    <!-- Request Blood -->
+    <string name="request_blood_title">Request Blood</string>
+    <string name="hint_patient_name">Patient Name</string>
+    <string name="hint_units_needed">Units Needed (1–20)</string>
+    <string name="hint_hospital">Hospital Name</string>
+    <string name="hint_contact_number">Contact Phone</string>
+    <string name="label_urgency">Urgency Level</string>
+    <string name="hint_required_by">Required By Date</string>
+    <string name="hint_note">Additional Note (Optional)</string>
+    <string name="btn_submit_request">Submit Blood Request</string>
+    <string name="dialog_confirm_request_title">Confirm Blood Request</string>
+    <string name="dialog_confirm_request_msg">Submit a %1$s request for %2$d unit(s) of %3$s for %4$s at %5$s?</string>
+    <string name="msg_request_submitted">Blood request posted successfully.</string>
+
+    <!-- Requests Feed -->
+    <string name="requests_title">Blood Requests</string>
+    <string name="tab_all_requests">All</string>
+    <string name="tab_matching_me">Matching Me</string>
+    <string name="tab_my_requests">My Requests</string>
+    <string name="request_units_format">%1$d unit(s) needed</string>
+    <string name="request_hospital_city">%1$s • %2$s</string>
+    <string name="request_required_by">Needed by %1$s</string>
+    <string name="btn_i_can_donate">I Can Donate</string>
+    <string name="btn_mark_fulfilled">Mark Fulfilled</string>
+    <string name="btn_delete">Delete</string>
+    <string name="dialog_accept_title">Confirm Donation Offer</string>
+    <string name="dialog_accept_msg">Are you sure you want to commit to donating %1$s blood for %2$s? Your status will be shared on this request.</string>
+    <string name="dialog_fulfill_title">Mark as Fulfilled</string>
+    <string name="dialog_fulfill_msg">Mark this blood request as fulfilled? This will close the request.</string>
+    <string name="dialog_delete_request_title">Delete Request</string>
+    <string name="dialog_delete_request_msg">Are you sure you want to permanently delete this blood request?</string>
+    <string name="msg_request_accepted">Thank you! You accepted this request. Please contact the requester.</string>
+    <string name="msg_request_fulfilled">Request marked as fulfilled.</string>
+    <string name="msg_request_deleted">Request deleted.</string>
+    <string name="empty_requests_title">No blood requests found</string>
+    <string name="empty_requests_subtitle">Requests matching this filter will appear here.</string>
+    <string name="status_open">Open</string>
+    <string name="status_accepted">Accepted</string>
+    <string name="status_fulfilled">Fulfilled</string>
+    <string name="urgency_normal">Normal</string>
+    <string name="urgency_urgent">Urgent</string>
+    <string name="urgency_critical">Critical</string>
+
+    <!-- Blood Banks -->
+    <string name="banks_title">Blood Banks</string>
+    <string name="banks_map_title">Blood Banks Map</string>
+    <string name="btn_map_view">Map View</string>
+    <string name="btn_directions">Directions</string>
+    <string name="label_available_stock">Blood Stock (Units)</string>
+    <string name="bank_stock_chip">%1$s: %2$d</string>
+    <string name="empty_banks_title">No blood banks available</string>
+    <string name="empty_banks_subtitle">Sample blood bank directory will appear here.</string>
+    <string name="err_no_maps">No maps application found to open directions</string>
+    <string name="map_tap_marker_hint">Tap a marker on the map to inspect stock and get directions</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="section_personal_info">Personal Information</string>
+    <string name="btn_save_profile">Save Changes</string>
+    <string name="msg_profile_updated">Profile updated successfully.</string>
+    <string name="label_available_to_donate">Available to Donate</string>
+    <string name="subtitle_available_to_donate">Show my profile in the donor search list</string>
+    <string name="label_last_donation">Last Donation Date</string>
+    <string name="hint_never_donated">Tap to set last donation date</string>
+    <string name="eligibility_eligible_now">Eligible to donate now</string>
+    <string name="eligibility_days_left">Eligible in %1$d day(s)</string>
+    <string name="label_dark_mode">Dark Mode</string>
+    <string name="subtitle_dark_mode">Switch between light and dark appearance</string>
+    <string name="section_donation_history">Donation History</string>
+    <string name="empty_donations">No recorded donations yet.</string>
+    <string name="donation_item_title">%1$s Blood Donation</string>
+    <string name="donation_item_subtitle">Date: %1$s</string>
+    <string name="btn_logout">Log Out</string>
+    <string name="dialog_logout_title">Log Out</string>
+    <string name="dialog_logout_msg">Are you sure you want to sign out of BloodLink?</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Admin Panel</string>
+    <string name="admin_tab_donors">Donors</string>
+    <string name="admin_tab_requests">Requests</string>
+    <string name="admin_tab_banks">Blood Banks</string>
+    <string name="admin_verify_donor">Verified</string>
+    <string name="admin_edit_stock">Edit Stock</string>
+    <string name="admin_seed_banks">Seed Sample Banks</string>
+    <string name="dialog_edit_stock_title">Update Stock: %1$s</string>
+    <string name="msg_stock_updated">Blood bank stock updated.</string>
+    <string name="msg_donor_verify_updated">Donor verification updated.</string>
+    <string name="msg_banks_seeded">Sample blood banks added to Firestore.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Urgent Blood Requests</string>
+    <string name="notif_channel_desc">Alerts when a new Urgent or Critical blood request matches your blood group and city</string>
+    <string name="notif_urgent_title">%1$s Need: %2$s Blood</string>
+    <string name="notif_urgent_body">%1$d unit(s) needed at %2$s, %3$s for %4$s.</string>
+
+    <!-- Common Dialog Buttons -->
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_back">Back</string>
 </resources>

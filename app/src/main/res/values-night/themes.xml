@@ -1,7 +1,23 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Bloodlink" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    <style name="Base.Theme.BloodLink" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blood_red_primary</item>
+        <item name="colorOnPrimary">@color/on_blood_red</item>
+        <item name="colorPrimaryContainer">@color/blood_red_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_blood_red_container</item>
+
+        <item name="colorSecondary">@color/soft_pink_secondary</item>
+        <item name="colorOnSecondary">@color/on_soft_pink</item>
+        <item name="colorSecondaryContainer">@color/soft_pink_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_soft_pink_container</item>
+
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="colorSurface">@color/app_surface</item>
+        <item name="colorSurfaceVariant">@color/app_surface_variant</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/app_card_stroke</item>
+
+        <item name="android:statusBarColor">@color/app_background</item>
+        <item name="android:navigationBarColor">@color/app_surface</item>
     </style>
 </resources>

@@ -1,9 +1,47 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Bloodlink" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Base.Theme.BloodLink" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blood_red_primary</item>
+        <item name="colorOnPrimary">@color/on_blood_red</item>
+        <item name="colorPrimaryContainer">@color/blood_red_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_blood_red_container</item>
+
+        <item name="colorSecondary">@color/soft_pink_secondary</item>
+        <item name="colorOnSecondary">@color/on_soft_pink</item>
+        <item name="colorSecondaryContainer">@color/soft_pink_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_soft_pink_container</item>
+
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="colorSurface">@color/app_surface</item>
+        <item name="colorSurfaceVariant">@color/app_surface_variant</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/app_card_stroke</item>
+
+        <item name="android:statusBarColor">@color/blood_red_dark</item>
+        <item name="android:navigationBarColor">@color/app_surface</item>
     </style>
 
-    <style name="Theme.Bloodlink" parent="Base.Theme.Bloodlink" />
+    <style name="Theme.BloodLink" parent="Base.Theme.BloodLink" />
+
+    <style name="Theme.BloodLink.Splash" parent="Theme.BloodLink">
+        <item name="android:statusBarColor">@color/blood_red_primary</item>
+    </style>
+
+    <style name="BloodGroupBadge">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/bg_blood_badge</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BloodLinkCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/app_surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeColor">@color/app_card_stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
 </resources>
