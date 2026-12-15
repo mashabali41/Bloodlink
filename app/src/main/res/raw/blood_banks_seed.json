@@ -1,0 +1,182 @@
+[
+  {
+    "id": "bank_01",
+    "name": "City Central Blood Bank",
+    "city": "New York",
+    "phone": "+12125550101",
+    "lat": 40.7580,
+    "lng": -73.9855,
+    "stock": {
+      "A+": 18,
+      "A-": 6,
+      "B+": 14,
+      "B-": 4,
+      "AB+": 9,
+      "AB-": 3,
+      "O+": 25,
+      "O-": 8
+    }
+  },
+  {
+    "id": "bank_02",
+    "name": "St. Jude Memorial Blood Center",
+    "city": "New York",
+    "phone": "+12125550144",
+    "lat": 40.7614,
+    "lng": -73.9544,
+    "stock": {
+      "A+": 12,
+      "A-": 5,
+      "B+": 10,
+      "B-": 2,
+      "AB+": 7,
+      "AB-": 1,
+      "O+": 19,
+      "O-": 6
+    }
+  },
+  {
+    "id": "bank_03",
+    "name": "Metro Red Cross Transfusion Unit",
+    "city": "Chicago",
+    "phone": "+13125550188",
+    "lat": 41.8858,
+    "lng": -87.6229,
+    "stock": {
+      "A+": 21,
+      "A-": 7,
+      "B+": 16,
+      "B-": 5,
+      "AB+": 8,
+      "AB-": 2,
+      "O+": 29,
+      "O-": 11
+    }
+  },
+  {
+    "id": "bank_04",
+    "name": "Mercy General Hospital Blood Bank",
+    "city": "Los Angeles",
+    "phone": "+12135550172",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "stock": {
+      "A+": 15,
+      "A-": 4,
+      "B+": 11,
+      "B-": 3,
+      "AB+": 6,
+      "AB-": 2,
+      "O+": 22,
+      "O-": 7
+    }
+  },
+  {
+    "id": "bank_05",
+    "name": "Bay Area Lifeline Blood Services",
+    "city": "San Francisco",
+    "phone": "+14155550190",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "stock": {
+      "A+": 14,
+      "A-": 6,
+      "B+": 13,
+      "B-": 4,
+      "AB+": 5,
+      "AB-": 3,
+      "O+": 17,
+      "O-": 9
+    }
+  },
+  {
+    "id": "bank_06",
+    "name": "Lone Star Regional Blood Bank",
+    "city": "Houston",
+    "phone": "+17135550129",
+    "lat": 29.7604,
+    "lng": -95.3698,
+    "stock": {
+      "A+": 19,
+      "A-": 5,
+      "B+": 15,
+      "B-": 3,
+      "AB+": 8,
+      "AB-": 2,
+      "O+": 26,
+      "O-": 6
+    }
+  },
+  {
+    "id": "bank_07",
+    "name": "Beacon Hill Hematology Center",
+    "city": "Boston",
+    "phone": "+16175550163",
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "stock": {
+      "A+": 11,
+      "A-": 8,
+      "B+": 9,
+      "B-": 4,
+      "AB+": 4,
+      "AB-": 3,
+      "O+": 16,
+      "O-": 10
+    }
+  },
+  {
+    "id": "bank_08",
+    "name": "Emerald City Blood Pavilion",
+    "city": "Seattle",
+    "phone": "+12065550135",
+    "lat": 47.6062,
+    "lng": -122.3321,
+    "stock": {
+      "A+": 17,
+      "A-": 5,
+      "B+": 12,
+      "B-": 2,
+      "AB+": 6,
+      "AB-": 1,
+      "O+": 21,
+      "O-": 8
+    }
+  },
+  {
+    "id": "bank_09",
+    "name": "National Capital Blood Care",
+    "city": "Washington",
+    "phone": "+12025550151",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "stock": {
+      "A+": 16,
+      "A-": 7,
+      "B+": 13,
+      "B-": 5,
+      "AB+": 7,
+      "AB-": 2,
+      "O+": 24,
+      "O-": 9
+    }
+  },
+  {
+    "id": "bank_10",
+    "name": "Sunshine Coast Donor Hub",
+    "city": "Miami",
+    "phone": "+13055550119",
+    "lat": 25.7617,
+    "lng": -80.1918,
+    "stock": {
+      "A+": 13,
+      "A-": 4,
+      "B+": 14,
+      "B-": 3,
+      "AB+": 5,
+      "AB-": 2,
+      "O+": 20,
+      "O-": 5
+    }
+  }
+]
