@@ -9,6 +9,7 @@ import android.view.ViewGroup;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.ViewModelProvider;
 
@@ -16,6 +17,7 @@ import com.bloodlink.app.R;
 import com.bloodlink.app.databinding.FragmentBanksMapBinding;
 import com.bloodlink.app.model.BloodBank;
 import com.bloodlink.app.utils.Constants;
+import com.bloodlink.app.utils.LocationHelper;
 import com.bloodlink.app.utils.Resource;
 import com.bloodlink.app.viewmodel.BanksViewModel;
 import com.google.android.material.snackbar.Snackbar;
@@ -64,6 +66,19 @@ public class BanksMapFragment extends Fragment {
     }
 
     private void setupDetailButtons() {
+        binding.fabMyLocation.setOnClickListener(v -> {
+            if (!LocationHelper.hasLocationPermission(requireContext())) {
+                Snackbar.make(binding.getRoot(), R.string.location_permission_rationale, Snackbar.LENGTH_SHORT).show();
+                return;
+            }
+            LocationHelper.fetchLastLocation(requireContext(), (lat, lng) -> {
+                if (binding == null) return;
+                GeoPoint myPoint = new GeoPoint(lat, lng);
+                binding.mapView.getController().animateTo(myPoint);
+                binding.mapView.getController().setZoom(11.0);
+            });
+        });
+
         binding.btnMapCall.setOnClickListener(v -> {
             if (selectedBank == null) return;
             try {
@@ -111,6 +126,7 @@ public class BanksMapFragment extends Fragment {
             Marker marker = new Marker(binding.mapView);
             marker.setPosition(point);
             marker.setTitle(bank.getName());
+            marker.setIcon(ContextCompat.getDrawable(requireContext(), R.drawable.ic_bank_marker));
             marker.setAnchor(Marker.ANCHOR_CENTER, Marker.ANCHOR_BOTTOM);
             marker.setOnMarkerClickListener((m, mapView) -> {
                 showBankDetails(bank);

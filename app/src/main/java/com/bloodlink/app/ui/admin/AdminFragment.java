@@ -93,6 +93,10 @@ public class AdminFragment extends Fragment {
             }
 
             @Override
+            public void onShare(BloodRequest request) {
+            }
+
+            @Override
             public void onAccept(BloodRequest request) {
             }
 

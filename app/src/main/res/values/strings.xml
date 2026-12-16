@@ -179,4 +179,20 @@
     <string name="btn_cancel">Cancel</string>
     <string name="btn_save">Save</string>
     <string name="btn_back">Back</string>
+    <string name="btn_close">Close</string>
+
+    <!-- Enhanced Compatibility, Sharing & Map Controls -->
+    <string name="btn_compatibility_guide">Compatibility Guide</string>
+    <string name="dialog_compatibility_title">Blood Compatibility (%1$s)</string>
+    <string name="compatibility_can_donate_to">You can donate to: %1$s</string>
+    <string name="compatibility_can_receive_from">You can receive from: %1$s</string>
+    <string name="section_my_compatibility">My Blood Compatibility</string>
+    <string name="btn_share">Share</string>
+    <string name="share_request_subject">Urgent Blood Needed: %1$s</string>
+    <string name="share_request_body">[BloodLink %1$s Request]\nPatient: %2$s\nBlood Group: %3$s (%4$d unit(s))\nHospital: %5$s, %6$s\nContact: %7$s\nRequired By: %8$s</string>
+    <string name="donor_assigned_badge">Donor committed</string>
+    <string name="accepted_by_you_badge">Accepted by you</string>
+    <string name="filter_bank_stock_label">Filter banks with available stock:</string>
+    <string name="cd_my_location">Center on my location</string>
+    <string name="location_unavailable_msg">Current GPS location is unavailable</string>
 </resources>

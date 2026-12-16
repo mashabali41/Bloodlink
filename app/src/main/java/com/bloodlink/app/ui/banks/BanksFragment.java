@@ -21,10 +21,12 @@ import com.bloodlink.app.databinding.FragmentBanksBinding;
 import com.bloodlink.app.model.BloodBank;
 import com.bloodlink.app.utils.Resource;
 import com.bloodlink.app.viewmodel.BanksViewModel;
+import com.google.android.material.chip.Chip;
 import com.google.android.material.snackbar.Snackbar;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
 
 /**
  * Displays the searchable Blood Banks Directory and provides navigation to the Map screen.
@@ -35,6 +37,7 @@ public class BanksFragment extends Fragment implements BloodBankAdapter.OnBankAc
     private BanksViewModel viewModel;
     private BloodBankAdapter adapter;
     private List<BloodBank> allBanks = new ArrayList<>();
+    private String selectedBloodGroup = "";
 
     @Nullable
     @Override
@@ -72,6 +75,23 @@ public class BanksFragment extends Fragment implements BloodBankAdapter.OnBankAc
             }
         });
 
+        binding.chipGroupBankStock.setOnCheckedStateChangeListener((group, checkedIds) -> {
+            if (checkedIds.isEmpty()) {
+                selectedBloodGroup = "";
+            } else {
+                int id = checkedIds.get(0);
+                if (id == R.id.chipBankAll) {
+                    selectedBloodGroup = "";
+                } else {
+                    Chip chip = group.findViewById(id);
+                    selectedBloodGroup = chip != null ? chip.getText().toString() : "";
+                }
+            }
+            String q = binding.etSearchBankCity.getText() != null
+                    ? binding.etSearchBankCity.getText().toString() : "";
+            filterBanks(q);
+        });
+
         observeData();
     }
 
@@ -100,6 +120,13 @@ public class BanksFragment extends Fragment implements BloodBankAdapter.OnBankAc
         List<BloodBank> filtered = new ArrayList<>();
         for (BloodBank bank : allBanks) {
             if (bank == null) continue;
+            if (!selectedBloodGroup.isEmpty()) {
+                Map<String, Integer> stock = bank.getStock();
+                Integer units = stock != null ? stock.get(selectedBloodGroup) : null;
+                if (units == null || units <= 0) {
+                    continue;
+                }
+            }
             if (q.isEmpty()) {
                 filtered.add(bank);
             } else {
